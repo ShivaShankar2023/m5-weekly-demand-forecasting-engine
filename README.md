@@ -1,16 +1,24 @@
 # m5-weekly-demand-forecasting-engine
 
-### virtual environment set up:
-- install virtual environment using conda -->  **conda create -p .venv**
-- activate the venv using --> **conda activate .venv/**
-- once it is activated install requirements using --> **pip install -r requirements.txt**
 
-### extract sample data of 200 series for the project
-- read the complete data use evualation file for sales and melt the data.
-- map the days column with d column from calendar data and get the date column
-- once we have unique_id(product*customer), date, sales. we can aggregate the data to week level.
+### 1.Virtual environment set up:
+- Install virtual environment using conda -->  **conda create -p .venv**
+- Activate the venv using --> **conda activate .venv/**
+- Once it is activated install requirements using --> **pip install -r requirements.txt**
+
+### 2.Extract sample data of 200 series for the project
+- refer notebook-**00-ss-m5_subset_data_extraction.ipynb** under notebooks folder of the project.
+- Read the complete data, filter for state_id = CA(california).
+- Use evualation sales dataset file for sales data and melt the data.
+- Map the day column with d column from calendar data and get the date column
+- Once we have unique_id(product*customer), date, sales. we can aggregate the data to week level.
 - Once we have weekly sales data apply Syntetos Boylan demand classfication and pick top 50 ids based on sales.
-- save the sample data for the project development.
+- Save the sample data for the project development.
+
+### 3.Data Exploration
+- refer notebook-**01-ss-m5_data_exploration.ipynb** under notebooks folder of the project.
+- 
+
 
 
 ## Project Organization
