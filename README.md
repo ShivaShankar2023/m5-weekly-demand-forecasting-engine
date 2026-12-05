@@ -19,6 +19,11 @@
 - refer notebook-**01-ss-m5_data_exploration.ipynb** under notebooks folder of the project.
 - 
 
+### 4.baseline models
+- refer notebook-**01-ss-m5_baseline_models.ipynb** under notebooks folder of the project.
+- Explored the baseline models Naive(last value), HistoricAverage, SeasonalNaive(last seasonal value).
+- out of 200 series Naive has been selected as best model on the basis of mape for 100 series
+
 
 
 ## Project Organization
